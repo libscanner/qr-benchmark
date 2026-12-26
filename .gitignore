@@ -1,0 +1,8 @@
+data/
+models/
+wechat_models/
+*.dll
+*.so
+__pycache__/
+*.pyc
+my-answers/
